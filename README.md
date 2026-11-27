@@ -1,3 +1,5 @@
+> Earlier profile snapshot. The current profile is maintained in [Ashish11828/Ashish11828](https://github.com/Ashish11828/Ashish11828).
+
 <h1 align="center">Hi 👋, I'm Ashish kumar</h1>
 <h3 align="center">🌟 XR Developer | 🤖 AI Developer | 📱 iOS & Android Developer |
   🚀 Innovator Hi, I’m Ashish Kumar! I specialize in crafting immersive XR experiences, cutting-edge AI solutions, and impactful mobile applications. 
@@ -39,4 +41,3 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ashish11828&show_icons=true&locale=en" alt="ashish11828" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ashish11828&" alt="ashish11828" /></p>
-
